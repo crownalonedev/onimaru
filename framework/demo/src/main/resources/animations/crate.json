@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "sequence": [
+    { "play": "crate_in" },
+    { "play": "crate_spin", "loop": 3 },
+    { "play": "crate_prize" }
+  ]
+}

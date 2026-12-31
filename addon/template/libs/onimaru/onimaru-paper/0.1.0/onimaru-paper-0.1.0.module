@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "onimaru",
+    "module": "onimaru-paper",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "onimaru",
+          "module": "onimaru-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "onimaru-paper-0.1.0.jar",
+          "url": "onimaru-paper-0.1.0.jar",
+          "size": 111702,
+          "sha512": "6755d925da4717e35ccdc5542ec28c083ede8ed918f496f5427dea79a64f0fd88a5fc9582691148bc96d26833559f5bf08edd042935ff62d3aea0007dadb36d1",
+          "sha256": "46dd55f8f7fd463e36bc93d3d00334f2cf6e7a98663d31cba9f457a31e201e74",
+          "sha1": "28353001a43829a020abd64487bdffac68acf6b1",
+          "md5": "e9879e4c2960a7ffbd47e7978ba76e2f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "onimaru",
+          "module": "onimaru-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "onimaru-paper-0.1.0.jar",
+          "url": "onimaru-paper-0.1.0.jar",
+          "size": 111702,
+          "sha512": "6755d925da4717e35ccdc5542ec28c083ede8ed918f496f5427dea79a64f0fd88a5fc9582691148bc96d26833559f5bf08edd042935ff62d3aea0007dadb36d1",
+          "sha256": "46dd55f8f7fd463e36bc93d3d00334f2cf6e7a98663d31cba9f457a31e201e74",
+          "sha1": "28353001a43829a020abd64487bdffac68acf6b1",
+          "md5": "e9879e4c2960a7ffbd47e7978ba76e2f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "onimaru-paper-0.1.0-sources.jar",
+          "url": "onimaru-paper-0.1.0-sources.jar",
+          "size": 40696,
+          "sha512": "f0d936cf9be8940f210d5bf407bd934950936c82bd01557ee8fc376366b5f6308ff99d63fd6a6448c7d13adb2ce89775765a1924dc73af4e71e0a8f91af6aff5",
+          "sha256": "55a6f38f86ef1e33d7ca0d6088f627b142406f4bc235562541a717e7eed4119b",
+          "sha1": "40c40d4138f35f29adfc2f75494b82c5a82d5514",
+          "md5": "d4e636bb286e2da8b6f8ed30fdc67308"
+        }
+      ]
+    }
+  ]
+}

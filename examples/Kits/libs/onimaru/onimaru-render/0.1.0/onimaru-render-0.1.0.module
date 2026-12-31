@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "onimaru",
+    "module": "onimaru-render",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "onimaru",
+          "module": "onimaru-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "onimaru-render-0.1.0.jar",
+          "url": "onimaru-render-0.1.0.jar",
+          "size": 608076,
+          "sha512": "7916e88ab1f9dba8e5f02877368acf7c6cb03903f5b34202032559d399017da33af594e2dea904c4936cb52ef8cdad6448c5f5eb8446432e6514f3a61fb6ab91",
+          "sha256": "9e2fb2270d8427e0e2ce48863c763818cfe5196526be125cf8e3a9b26889bb25",
+          "sha1": "a0609797e7fc7e03faa2c218dd5d0987a1cb5743",
+          "md5": "4b90b5ec49ca8bd1693632a62cd1dfa8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "onimaru",
+          "module": "onimaru-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.yaml",
+          "module": "snakeyaml",
+          "version": {
+            "requires": "2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "onimaru-render-0.1.0.jar",
+          "url": "onimaru-render-0.1.0.jar",
+          "size": 608076,
+          "sha512": "7916e88ab1f9dba8e5f02877368acf7c6cb03903f5b34202032559d399017da33af594e2dea904c4936cb52ef8cdad6448c5f5eb8446432e6514f3a61fb6ab91",
+          "sha256": "9e2fb2270d8427e0e2ce48863c763818cfe5196526be125cf8e3a9b26889bb25",
+          "sha1": "a0609797e7fc7e03faa2c218dd5d0987a1cb5743",
+          "md5": "4b90b5ec49ca8bd1693632a62cd1dfa8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "onimaru-render-0.1.0-sources.jar",
+          "url": "onimaru-render-0.1.0-sources.jar",
+          "size": 515349,
+          "sha512": "69e05d5fc8a8d259e0485faa1cd3681a901010672e1a09d29fe7287b10f34b1dcd391fa7dd98058004f1e52c7ae0cef62bbcb4accd78fe69ee036c92b33035d8",
+          "sha256": "d55cd4d5a18710b3666ca5e893e43ef1459a244412c616fef7484ab36c75ab61",
+          "sha1": "4479e944c159a51da0fa856aea3792dfb8d07311",
+          "md5": "6988f5a9158ca150401e89f02dacab11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "onimaru",
+  "version": "0.1.0",
+  "description": "Make Minecraft plugins with menus that look good, and see them before anyone else does.",
+  "author": {
+    "name": "Onimaru"
+  },
+  "license": "MIT",
+  "keywords": [
+    "minecraft",
+    "paper",
+    "plugin",
+    "java"
+  ]
+}

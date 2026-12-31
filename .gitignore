@@ -1,0 +1,22 @@
+# Built again from the source
+build/
+.gradle/
+node_modules/
+dist/
+.vite/
+
+# The test server: worlds, logs and Mojang's files
+run/
+
+# This PC only
+.idea/
+*.iml
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key

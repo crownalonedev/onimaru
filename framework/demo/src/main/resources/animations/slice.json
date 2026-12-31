@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "length": 56,
+  "moments": { "ready": 10, "cut": 16, "land": 32, "leave": 46 },
+  "tracks": {
+    "bottom": {
+      "block": "bamboo_mosaic_slab[type=bottom]",
+      "position": [
+        { "at": 0, "to": [0, 0, 0] },
+        { "at": 6, "to": [0, 0.5, 0], "ease": "back-out" },
+        { "at": "leave", "to": [0, 0.5, 0] },
+        { "at": 54, "to": [0, 0, 0], "ease": "back-in" }
+      ],
+      "scale": [
+        { "at": 0, "to": 0 },
+        { "at": 6, "to": 1, "ease": "back-out" },
+        { "at": "leave", "to": 1 },
+        { "at": 54, "to": 0, "ease": "back-in" }
+      ]
+    },
+    "top": {
+      "block": "bamboo_mosaic_slab[type=top]",
+      "position": [
+        { "at": 0, "to": [0, 0, 0] },
+        { "at": 6, "to": [0, 0.5, 0], "ease": "back-out" },
+        { "at": "cut", "to": [0, 0.5, 0] },
+        { "at": 22, "to": [0.55, 0.55, 0], "ease": "quad-out" },
+        { "at": 26, "to": [1, 0.35, 0], "ease": "linear" },
+        { "at": "land", "to": [1.2, 0, 0], "ease": "quad-in" }
+      ],
+      "rotation": [
+        { "at": "cut", "to": [0, 0, 0] },
+        { "at": 24, "to": [0, 0, -14], "ease": "sine-out" },
+        { "at": "land", "to": [0, 0, 0], "ease": "quad-in" }
+      ],
+      "scale": [
+        { "at": 0, "to": 0 },
+        { "at": 6, "to": 1, "ease": "back-out" },
+        { "at": "leave", "to": 1 },
+        { "at": 54, "to": 0, "ease": "back-in" }
+      ]
+    },
+    "sword": {
+      "item": "iron_sword",
+      "position": [
+        { "at": 4, "to": [-1.2, 1.1, 0.5] },
+        { "at": "ready", "to": [-1.4, 1.1, 0.5], "ease": "sine-out" },
+        { "at": 13, "to": [-1.3, 0.5, 0.35], "ease": "sine-in-out" },
+        { "at": 18, "to": [1.4, 0.5, 0.35], "ease": "linear" },
+        { "at": 25, "to": [2, 1.2, 0.5], "ease": "cubic-out" }
+      ],
+      "rotation": [
+        { "at": 4, "to": [0, 0, 45] },
+        { "at": "ready", "to": [20, 0, 45], "ease": "sine-out" },
+        { "at": 13, "to": [-90, 0, 45], "ease": "sine-in-out" },
+        { "at": 18, "to": [-90, 0, 45] },
+        { "at": 25, "to": [0, 0, 45], "ease": "cubic-out" }
+      ],
+      "scale": [
+        { "at": 4, "to": 0 },
+        { "at": 9, "to": 1.3, "ease": "back-out" },
+        { "at": 21, "to": 1.3 },
+        { "at": 27, "to": 0, "ease": "quad-in" }
+      ]
+    }
+  },
+  "particles": [
+    { "at": "cut", "type": "sweep_attack", "position": [0, 0.7, 1], "count": 1 },
+    { "at": "land", "type": "poof", "position": [1.2, 0.35, 0], "count": 8, "spread": [0.5, 0.05, 0.5], "speed": 0.02 }
+  ],
+  "sounds": [
+    { "at": "cut", "type": "entity.player.attack.sweep", "volume": 0.8, "pitch": 1.1 },
+    { "at": "land", "type": "block.bamboo_wood.fall", "volume": 0.8, "pitch": 0.8 }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "onimaru",
+  "description": "Onimaru, the Minecraft plugin framework",
+  "owner": { "name": "Onimaru" },
+  "plugins": [{ "name": "onimaru", "source": "./addon", "description": "Make Minecraft plugins with menus that look good." }]
+}

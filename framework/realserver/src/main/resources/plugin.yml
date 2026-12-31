@@ -1,0 +1,4 @@
+name: OnimaruRealServerTest
+version: 1.0.0
+main: onimaru.realserver.Suite
+api-version: '1.21'

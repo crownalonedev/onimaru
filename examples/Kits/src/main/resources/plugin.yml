@@ -1,0 +1,16 @@
+name: Kits
+version: "${version}"
+main: com.example.kits.Kits
+api-version: "1.21.11"
+softdepend: [Nexo, ItemsAdder, Oraxen]
+description: Kits with prices and cooldowns
+permissions:
+  kits.use:
+    description: Open the kits menu
+    default: true
+  kits.admin:
+    description: Reload the settings
+    default: op
+  kits.vip:
+    description: Take the VIP kit
+    default: op

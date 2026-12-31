@@ -1,0 +1,10 @@
+name: NAME
+version: "${version}"
+main: PACKAGE.NAME
+api-version: "1.21.11"
+softdepend: [Nexo, ItemsAdder, Oraxen]
+description: A plugin made with Onimaru
+permissions:
+  LOWER.use:
+    description: Open the menu
+    default: true

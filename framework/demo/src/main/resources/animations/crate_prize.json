@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "length": 80,
+  "moments": { "rise": 0, "land": 16, "name": 24, "leave": 70 },
+  "preview": { "prize": "netherite_sword", "name": "Netherite Sword" },
+  "tracks": {
+    "prize": {
+      "item": "{prize}",
+      "position": [
+        { "at": "rise", "to": [0, 1.2, 0] },
+        { "at": 9, "to": [0, 2, 0], "ease": "quad-out" },
+        { "at": "land", "to": [0, 0.84, 0], "ease": "quad-in" },
+        { "at": 21, "to": [0, 1.05, 0], "ease": "quad-out" },
+        { "at": 28, "to": [0, 0.95, 0], "ease": "sine-in-out" }
+      ],
+      "rotation": [
+        { "at": "rise", "to": [0, 0, 0] },
+        { "at": "land", "to": [0, 360, 0], "ease": "sine-in-out" },
+        { "at": 80, "to": [0, 720, 0], "ease": "linear" }
+      ],
+      "scale": [
+        { "at": "rise", "to": 0.9 },
+        { "at": 9, "to": 1.1, "ease": "quad-out" },
+        { "at": "leave", "to": 1.1 },
+        { "at": 80, "to": 0, "ease": "back-in" }
+      ]
+    },
+    "stand": {
+      "block": "gold_block",
+      "position": [{ "at": 0, "to": [0, 0.15, 0] }],
+      "scale": [
+        { "at": 0, "to": [0, 0.3, 0] },
+        { "at": 8, "to": [1.1, 0.3, 1.1], "ease": "back-out" },
+        { "at": "leave", "to": [1.1, 0.3, 1.1] },
+        { "at": 80, "to": [0, 0.3, 0], "ease": "back-in" }
+      ]
+    },
+    "label": {
+      "text": [{ "at": "name", "to": "<orange><b>{name}</b></orange>" }],
+      "position": [
+        { "at": "name", "to": [0, 1.6, 0] },
+        { "at": 32, "to": [0, 1.9, 0], "ease": "back-out" }
+      ],
+      "scale": [
+        { "at": "name", "to": 0 },
+        { "at": 32, "to": 1, "ease": "back-out" },
+        { "at": "leave", "to": 1 },
+        { "at": 76, "to": 0, "ease": "quad-in" }
+      ]
+    }
+  },
+  "particles": [
+    { "at": "land", "type": "crit", "position": [0, 0.35, 0], "count": 14, "spread": [0.3, 0.05, 0.3], "speed": 0.2 },
+    { "at": "name", "type": "firework", "position": [0, 1.1, -0.3], "count": 10, "spread": 0.2, "speed": 0.08 }
+  ],
+  "sounds": [
+    { "at": "land", "type": "block.anvil.land", "volume": 0.4, "pitch": 1.5 },
+    { "at": "name", "type": "entity.player.levelup", "volume": 0.6, "pitch": 1.2 }
+  ]
+}

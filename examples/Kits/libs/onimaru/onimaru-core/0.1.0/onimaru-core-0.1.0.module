@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "onimaru",
+    "module": "onimaru-core",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "onimaru-core-0.1.0.jar",
+          "url": "onimaru-core-0.1.0.jar",
+          "size": 226772,
+          "sha512": "19233ed92b6b651010725d0883a33ff2ab438745051272ec9f52730d45915f5e48f7b4b318965faf0e4acda59f7fb858741cd077886c4509151cb81647bd5226",
+          "sha256": "d33cb40dff4f9bcb8c11bc70e5761ebf6d52cfcbdeba90dbc2cfce3dd60b358c",
+          "sha1": "936301a048c0b9a076f50a37554c6b98b357990f",
+          "md5": "9b22eeb6f97d84f0b26104db64343501"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "onimaru-core-0.1.0.jar",
+          "url": "onimaru-core-0.1.0.jar",
+          "size": 226772,
+          "sha512": "19233ed92b6b651010725d0883a33ff2ab438745051272ec9f52730d45915f5e48f7b4b318965faf0e4acda59f7fb858741cd077886c4509151cb81647bd5226",
+          "sha256": "d33cb40dff4f9bcb8c11bc70e5761ebf6d52cfcbdeba90dbc2cfce3dd60b358c",
+          "sha1": "936301a048c0b9a076f50a37554c6b98b357990f",
+          "md5": "9b22eeb6f97d84f0b26104db64343501"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "onimaru-core-0.1.0-sources.jar",
+          "url": "onimaru-core-0.1.0-sources.jar",
+          "size": 83338,
+          "sha512": "9586d45f5f0c28eedc8150afb3b7b8cffbe132565a28e8a4bdc16667b43ae1d684d3a4845b86c2f56d74ec15d56725b39de5a09fe65573cf40588a39f0bd5668",
+          "sha256": "3b34eeb3763dda3e12f0e91753eb94a6bad42f731717cab4869ab9a9f9dd39ec",
+          "sha1": "1807f67c069f0418aebb30da47918f3923fbb9da",
+          "md5": "d9b6b2f4b72cd42ab1620e2e898e6e35"
+        }
+      ]
+    }
+  ]
+}

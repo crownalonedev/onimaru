@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "length": 64,
+  "moments": { "burst": 10, "words": 13, "leave": 52 },
+  "preview": { "level": "25" },
+  "tracks": {
+    "star": {
+      "item": "nether_star",
+      "facing": "player",
+      "position": [
+        { "at": 0, "to": [0, 1.7, 0] },
+        { "at": "burst", "to": [0, 2.5, 0], "ease": "cubic-out" }
+      ],
+      "scale": [
+        { "at": 0, "to": 0 },
+        { "at": 6, "to": 0.8, "ease": "back-out" },
+        { "at": 8, "to": 0.7, "ease": "sine-in-out" },
+        { "at": "burst", "to": 1.4, "ease": "quad-in" },
+        { "at": 12, "to": 0, "ease": "quad-in" }
+      ]
+    },
+    "title": {
+      "text": "<orange><b>LEVEL UP</b></orange>",
+      "position": [
+        { "at": "words", "to": [0, 2.4, 0] },
+        { "at": 21, "to": [0, 2.6, 0], "ease": "back-out" }
+      ],
+      "scale": [
+        { "at": "words", "to": 0 },
+        { "at": 21, "to": 2, "ease": "back-out" },
+        { "at": "leave", "to": 2 },
+        { "at": 60, "to": 0, "ease": "back-in" }
+      ]
+    },
+    "level": {
+      "text": "<white>You are now level <green>{level}</green></white>",
+      "position": [{ "at": "words+4", "to": [0, 2.25, 0] }],
+      "scale": [
+        { "at": "words+4", "to": 0 },
+        { "at": 25, "to": 1, "ease": "back-out" },
+        { "at": "leave", "to": 1 },
+        { "at": 60, "to": 0, "ease": "back-in" }
+      ]
+    }
+  },
+  "particles": [
+    { "at": "burst", "type": "totem_of_undying", "position": [0, 2.3, 0], "count": 30, "spread": 0.2, "speed": 0.25 }
+  ],
+  "sounds": [
+    { "at": "burst", "type": "entity.player.levelup", "volume": 0.7 }
+  ]
+}

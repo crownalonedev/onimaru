@@ -1,0 +1,25 @@
+name: OnimaruDemo
+version: "0.1.0"
+main: onimaru.demo.Demo
+api-version: "1.21.11"
+description: The Onimaru example shop
+softdepend: [Nexo, ItemsAdder, Oraxen]
+permissions:
+  onimarudemo.items:
+    description: Get items with custom textures with /items
+    default: op
+  onimarudemo.heads:
+    description: Get heads with their own skins with /heads
+    default: op
+  onimarudemo.animations:
+    description: Pause, slow down and jump through animations with /animation
+    default: op
+  onimarudemo.sounds:
+    description: Change how every menu sounds with /sounds
+    default: op
+  onimarudemo.messages:
+    description: Send test messages, some to everyone, with /messages
+    default: op
+  onimarudemo.give:
+    description: Give money with /coins give
+    default: op
